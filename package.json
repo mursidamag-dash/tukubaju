@@ -12,5 +12,8 @@
     "@astrojs/cloudflare": "14.4.9",
     "@supabase/supabase-js": "2.118.0",
     "astro": "7.4.13"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.21"
   }
 }
